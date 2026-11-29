@@ -1,0 +1,73 @@
+{
+  "task": "capstone",
+  "n_rows": 30000,
+  "n_clients": 32,
+  "base_rate": 0.5421,
+  "results_table": [
+    {
+      "method": "Random (base rate)",
+      "roc_auc": 0.5,
+      "auc_std": NaN,
+      "precision@100": 0.542,
+      "precision@500": 0.542
+    },
+    {
+      "method": "Hand-written rule (Week 4)",
+      "roc_auc": 0.526,
+      "auc_std": 0.04782749358044505,
+      "precision@100": 0.81,
+      "precision@500": 0.729
+    },
+    {
+      "method": "Logistic Regression",
+      "roc_auc": 0.658,
+      "auc_std": 0.03032809689608446,
+      "precision@100": 0.8,
+      "precision@500": 0.747
+    },
+    {
+      "method": "Decision Tree (depth 3)",
+      "roc_auc": 0.611,
+      "auc_std": 0.06812483293714439,
+      "precision@100": 0.602,
+      "precision@500": 0.616
+    },
+    {
+      "method": "Random Forest",
+      "roc_auc": 0.668,
+      "auc_std": 0.03630139293127125,
+      "precision@100": 0.682,
+      "precision@500": 0.736
+    },
+    {
+      "method": "Gradient Boosting",
+      "roc_auc": 0.677,
+      "auc_std": 0.042396550949990404,
+      "precision@100": 0.776,
+      "precision@500": 0.738
+    }
+  ],
+  "audit_summary": {
+    "without_leak": 0.658,
+    "with_synthetic_leak": 0.716,
+    "pre_label_features_only": 0.66
+  },
+  "honest_model_precision_at_k": {
+    "50": 0.88,
+    "100": 0.86,
+    "250": 0.816,
+    "500": 0.774,
+    "1000": 0.755
+  },
+  "reason_code_counts": {
+    "fresh": 18713,
+    "stale_only": 6290,
+    "other": 1994,
+    "ctr_gap_page1": 1787,
+    "ctr_gap_and_stale": 1216
+  },
+  "top_client_share": {
+    "100": 0.78,
+    "500": 0.684
+  }
+}
